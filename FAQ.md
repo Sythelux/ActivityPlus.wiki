@@ -2,7 +2,7 @@
 
 ## Why are Events, Groups, Gatherings and Places greyed out?
 
-They work, but each needs a second service set up in Settings (an event, group, video or maps provider) and more testing. This release keeps them off. See [Feature Tour](Feature-Tour#coming-soon).
+They work, but they need more testing. Events, Gatherings and Places also need a second service set up in Settings (an event, video or maps provider); Groups needs a group provider only for posting. This release keeps them off. See [Coming soon](Home#coming-soon).
 
 ## Why are Photos and Pages greyed out?
 

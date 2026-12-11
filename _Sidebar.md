@@ -1,7 +1,7 @@
 - [Home](Home)
 - [Installation](Installation)
 - [Configuration](Configuration)
-- [Feature Tour](Feature-Tour)
+- [How It Works](How-It-Works)
 - [Server Support](Server-Support)
 - [Contributing](Contributing)
 - [FAQ](FAQ)

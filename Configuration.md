@@ -46,7 +46,7 @@ Open Settings > Services. These are optional and off until you fill them in. The
 | Home area | The town or city that "Recommended places near ..." is about. You type it and it is looked up once; it never uses your location. |
 | Identity verification (Keyoxide) | A Keyoxide instance used to verify linked accounts (Matrix, XMPP, Bluesky and others) on profiles. |
 
-Events, Groups, Gatherings and Places are greyed out in this release regardless of these settings. See [Feature Tour](Feature-Tour#coming-soon).
+Events, Groups, Gatherings and Places are greyed out in this release regardless of these settings. See [Coming soon](Home#coming-soon).
 
 ## Other settings
 
