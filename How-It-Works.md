@@ -47,6 +47,10 @@ Then it ranks the pool itself:
 
 The result is cached in your browser for 10 minutes. If the server starts rate-limiting, Activity+ backs off instead of retrying.
 
+## Links
+
+Explore > Links shows your server's trending links (`/api/v1/trends/links`). If the server has none, Activity+ builds the list itself from the link cards in recent local and public posts: it groups them by address, counts how many different people shared each one, and sorts by sharers, then boosts, then favourites. That fallback follows the Top Links view in [Phanpy](https://phanpy.social), the Mastodon web client by Chee Aun; thank you. When the server is rate-limiting, Activity+ skips the fallback and says so.
+
 ## People
 
 People (in Explore and in the Waffle) has two parts.

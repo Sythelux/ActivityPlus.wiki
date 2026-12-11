@@ -90,6 +90,13 @@ If a server cannot do something, or you are not allowed to, Activity+ shows the 
 - [Installation](Installation): run it with bun, or as a container.
 - [Configuration](Configuration): environment variables and the per-user providers in Settings.
 - [How It Works](How-It-Works): what each feature is built on and what Activity+ adds.
+- [Catch Up](Catch-Up): read a stream back over a fixed window, then sort, filter and group it.
+- [What's Hot](Whats-Hot): where popular posts come from and exactly how they are ranked.
+- [People](People): suggested accounts and "people you might know", and how they are ranked.
+- [Lists](Lists): your server's lists, how to fill them, and how they appear on Home.
+- [Search](Search): operators, kind filters and what each server can answer.
+- [Hashtags](Hashtags): the tag tab on a card, the tag face, and how related tags are found.
+- [Notifications](Notifications): the bell, the filters, read state and browser alerts.
 - [Server Support](Server-Support): what the code does for each kind of server.
 - [Contributing](Contributing): scripts, checks, commit style, translations.
 - [FAQ](FAQ)
